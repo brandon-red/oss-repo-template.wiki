@@ -10,3 +10,15 @@ Week of 3/7/2022:
 ------------------
 *Spring Break*  
 No work done.
+
+Week of 3/14/2022:
+------------------
+Not much work done, but began brainstorming for a Slots implementation. 
+
+Week of 3/21/2022:
+------------------
+Discussed transitioning frontend to use React and assigned myself to convert the current Blackjack implementation, coded in JavaScript, to React using TypeScript.  
+
+Week of 3/28/2022:
+------------------
+Converted the Blackjack implementation to TypeScript as a way to get an idea of the types and a better knowledge of the way the game is designed. This will be useful in creating the React Component for the Blackjack game. 
