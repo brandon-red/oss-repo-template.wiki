@@ -22,3 +22,4 @@ Discussed transitioning frontend to use React and assigned myself to convert the
 Week of 3/28/2022:
 ------------------
 Converted the Blackjack implementation to TypeScript as a way to get an idea of the types and a better knowledge of the way the game is designed. This will be useful in creating the React Component for the Blackjack game. 
+Edit 3/30: Created component for a card to be used in the Blackjack Game. 
