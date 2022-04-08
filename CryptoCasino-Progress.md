@@ -21,5 +21,8 @@ Discussed transitioning frontend to use React and assigned myself to convert the
 
 Week of 3/28/2022:
 ------------------
-Converted the Blackjack implementation to TypeScript as a way to get an idea of the types and a better knowledge of the way the game is designed. This will be useful in creating the React Component for the Blackjack game.   
-*Edit 3/30*: Created component for a card to be used in the Blackjack Game. 
+Converted the Blackjack implementation to TypeScript as a way to get an idea of the types and a better knowledge of the way the game is designed. This will be useful in creating the React Component for the Blackjack game. Created React implementation of Card and Player class, improving the design of the Blackjack game that implemented prior.
+
+Week of 4/4/2022:
+-----------------
+Began working with Jeremy on integrating the smart contracts into the front end and started working on the "Hit/Stand" functionality and displaying the dealer hand due to its difference from a regular player since the 2nd card dealt to the dealer is hidden and the actions the dealer takes have some differences than a regular player.
